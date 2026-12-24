@@ -1,0 +1,621 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Cirta Grand Hotel</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;500&display=swap">
+<style>
+/* Layout: full-bleed bands, centered 1180px inner wrapper, alternating ink and ivory bands, grids that collapse to one column on phones */
+:root{
+  --ink:#0b0a08;        /* black */
+  --ink-2:#14120e;      /* raised black */
+  --gold:#c9a24b;       /* gold */
+  --gold-2:#e3c677;     /* light gold */
+  --ivory:#f6f0e2;      /* ivory */
+  --bg:var(--ink); --bg-2:var(--ink-2); --fg:var(--ivory); --muted:#b4aa93; --line:rgba(201,162,75,.28); --accent:var(--gold); --accent-2:var(--gold-2); --on-accent:#14100a; --card:#15130f;
+  --font-display:"Cormorant Garamond","Amiri",Georgia,serif;
+  --font-body:"Jost","Noto Naskh Arabic",system-ui,sans-serif;
+  color-scheme:dark;
+}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#f6f0e2;--bg-2:#efe6d1;--fg:#16130d;--muted:#625a47;--line:rgba(120,90,20,.3);--accent:#8a6a1e;--accent-2:#6e5214;--on-accent:#fdf8ea;--card:#fbf6e9;color-scheme:light}}
+:root[data-theme="light"]{--bg:#f6f0e2;--bg-2:#efe6d1;--fg:#16130d;--muted:#625a47;--line:rgba(120,90,20,.3);--accent:#8a6a1e;--accent-2:#6e5214;--on-accent:#fdf8ea;--card:#fbf6e9;color-scheme:light}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:5.5rem}
+body{background:var(--bg);color:var(--fg);font-family:var(--font-body);font-size:16px;line-height:1.65;font-weight:300;padding-block:0;padding-left:max(0px,env(safe-area-inset-left,0px));padding-right:max(0px,env(safe-area-inset-right,0px));overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--ink);z-index:60}
+.wrap{max-width:1180px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--font-display);font-weight:500;line-height:1.1;margin:0;text-wrap:balance}
+h2{font-size:clamp(2rem,4.5vw,3.2rem)}
+h3{font-size:1.5rem}
+p{margin:0}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--accent-2);outline-offset:3px}
+.eyebrow{font-size:.74rem;letter-spacing:.28em;text-transform:uppercase;color:var(--accent);display:flex;align-items:center;gap:.8rem;margin-bottom:1rem}
+.eyebrow::before{content:"";width:2.2rem;height:1px;background:var(--accent)}
+[dir="rtl"] .eyebrow{letter-spacing:0}
+section{padding-block:clamp(3.5rem,8vw,6.5rem)}
+.band-2{background:var(--bg-2)}
+.lead{max-width:62ch;color:var(--muted);margin-top:1.2rem}
+.head{margin-bottom:2.6rem}
+
+/* demo bar + header */
+.demo{background:var(--gold);color:#14100a;font-size:.78rem;text-align:center;padding:.4rem 1rem;letter-spacing:.04em;position:relative;z-index:50;padding-top:calc(.4rem + env(safe-area-inset-top,0px))}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:55;background:color-mix(in srgb,var(--ink) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);color:var(--ivory)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:4.2rem}
+.logo{display:flex;align-items:center;gap:.7rem;text-decoration:none;font-family:var(--font-display);font-size:1.35rem;letter-spacing:.08em;white-space:nowrap}
+.logo svg{width:30px;height:30px;flex:none}
+nav ul{display:flex;gap:1.5rem;list-style:none;margin:0;padding:0}
+nav a{text-decoration:none;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:#d8cfb8;padding:.3rem 0;border-bottom:1px solid transparent;transition:color .25s,border-color .25s}
+[dir="rtl"] nav a{letter-spacing:0;font-size:.95rem}
+nav a:hover{color:var(--gold-2);border-color:var(--gold)}
+.tools{display:flex;align-items:center;gap:.6rem}
+.lang{display:flex;border:1px solid rgba(201,162,75,.45);border-radius:2px}
+.lang button{background:none;border:0;color:#d8cfb8;font:inherit;font-size:.78rem;padding:.35rem .6rem;cursor:pointer;letter-spacing:.06em}
+.lang button[aria-pressed="true"]{background:var(--gold);color:#14100a}
+.burger{display:none;background:none;border:1px solid rgba(201,162,75,.45);color:var(--ivory);width:2.4rem;height:2.4rem;cursor:pointer;font-size:1.1rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;background:var(--accent);color:var(--on-accent);border:1px solid var(--accent);padding:.85rem 1.8rem;font:inherit;font-weight:500;font-size:.82rem;letter-spacing:.18em;text-transform:uppercase;text-decoration:none;cursor:pointer;transition:background .3s,color .3s,transform .3s}
+[dir="rtl"] .btn{letter-spacing:0;font-size:.95rem}
+.btn:hover{background:transparent;color:var(--accent-2)}
+.btn.ghost{background:transparent;color:var(--fg)}
+.btn.ghost:hover{background:var(--accent);color:var(--on-accent)}
+header .btn{padding:.55rem 1.1rem;background:var(--gold);color:#14100a;border-color:var(--gold)}
+header .btn:hover{background:transparent;color:var(--gold-2)}
+
+/* photo placeholders */
+.ph{position:relative;overflow:hidden;background:#1a1610;isolation:isolate}
+.ph::before{content:"";position:absolute;inset:0;background:var(--g);z-index:-2;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.ph::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 120%,rgba(0,0,0,.55),transparent 60%),repeating-linear-gradient(135deg,rgba(255,255,255,.025) 0 2px,transparent 2px 14px);z-index:-1}
+.ph:hover::before{transform:scale(1.06)}
+.ph svg.motif{position:absolute;inset:0;width:100%;height:100%;opacity:.5}
+.ph .tag{position:absolute;left:.8rem;bottom:.7rem;font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:rgba(246,240,226,.75);background:rgba(0,0,0,.45);padding:.2rem .5rem}
+[dir="rtl"] .ph .tag{left:auto;right:.8rem;letter-spacing:0}
+
+/* hero */
+.hero{margin-top:calc(-1 * env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + clamp(3rem,8vw,6rem));padding-bottom:clamp(3rem,7vw,5rem);position:relative;color:var(--ivory);background:radial-gradient(ellipse 60% 60% at 75% 30%,rgba(201,162,75,.22),transparent 70%),linear-gradient(180deg,#0b0a08,#17130b 70%,#0b0a08);overflow:hidden}
+.hero svg.skyline{position:absolute;inset-inline:0;bottom:0;width:100%;height:46%;opacity:.55}
+.hero .wrap{position:relative;display:grid;gap:1.6rem}
+.hero .stars{color:var(--gold-2);letter-spacing:.4em;font-size:.9rem;animation:rise 1s .1s both}
+.hero h1{font-size:clamp(2.8rem,8.5vw,6.4rem);letter-spacing:.01em;max-width:14ch;animation:rise 1s .25s both}
+.hero h1 em{color:var(--gold-2);font-weight:400}
+.hero p.sub{max-width:52ch;color:#cdc4ad;font-size:1.1rem;animation:rise 1s .4s both}
+.hero .cta{display:flex;flex-wrap:wrap;gap:1rem;animation:rise 1s .55s both}
+.hero .btn.ghost{color:var(--ivory)}
+.facts{display:flex;flex-wrap:wrap;gap:2rem 3rem;margin-top:2.4rem;padding-top:1.6rem;border-top:1px solid rgba(201,162,75,.3);animation:rise 1s .7s both}
+.facts div{display:grid;gap:.15rem}
+.facts b{font-family:var(--font-display);font-weight:500;font-size:2rem;color:var(--gold-2);line-height:1}
+.facts span{font-size:.76rem;letter-spacing:.16em;text-transform:uppercase;color:#bdb39b}
+[dir="rtl"] .facts span{letter-spacing:0;font-size:.9rem}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+
+/* about */
+.split{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(2rem,5vw,4.5rem);align-items:center}
+.split .ph{aspect-ratio:4/5;max-width:100%}
+.amen{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem 1.6rem;margin-top:1.8rem;padding:0;list-style:none}
+.amen li{display:flex;gap:.6rem;align-items:baseline;font-size:.95rem}
+.amen li::before{content:"◆";color:var(--accent);font-size:.55rem;transform:translateY(-.15em)}
+
+/* cards grids */
+.grid{display:grid;gap:1.6rem}
+.rooms{grid-template-columns:repeat(2,minmax(0,1fr))}
+.room{background:var(--card);border:1px solid var(--line);display:grid;grid-template-rows:auto 1fr;min-width:0}
+.room .ph{aspect-ratio:16/10}
+.room .body{padding:1.5rem;display:flex;flex-direction:column;gap:.8rem}
+.room .meta{display:flex;flex-wrap:wrap;gap:.4rem 1rem;font-size:.8rem;color:var(--muted)}
+.room .price{margin-top:auto;display:flex;align-items:end;justify-content:space-between;gap:1rem;padding-top:1rem;border-top:1px solid var(--line)}
+.room .price b{font-family:var(--font-display);font-size:1.7rem;font-weight:500;color:var(--accent-2);font-variant-numeric:tabular-nums}
+.room .price small{display:block;color:var(--muted);font-size:.72rem}
+.thumbs{display:flex;gap:.4rem}
+.thumbs button{width:2.6rem;height:1.8rem;border:1px solid var(--line);cursor:pointer;padding:0;background:var(--g);opacity:.6}
+.thumbs button[aria-pressed="true"]{opacity:1;outline:1px solid var(--accent);outline-offset:2px}
+
+.dine{grid-template-columns:repeat(3,minmax(0,1fr))}
+.venue{border:1px solid var(--line);background:var(--card);min-width:0;display:flex;flex-direction:column}
+.venue .ph{aspect-ratio:3/2}
+.venue .body{padding:1.4rem;display:flex;flex-direction:column;gap:.8rem;flex:1}
+.venue .hours{font-size:.78rem;color:var(--accent);letter-spacing:.08em}
+.menu{list-style:none;margin:.4rem 0 0;padding:0;display:grid;gap:.55rem}
+.menu li{display:flex;gap:.6rem;align-items:baseline;font-size:.92rem}
+.menu li i{flex:1;border-bottom:1px dotted var(--line);transform:translateY(-.25em)}
+.menu li span:last-child{color:var(--accent-2);font-variant-numeric:tabular-nums;white-space:nowrap}
+.note{font-size:.78rem;color:var(--muted);margin-top:1rem}
+
+.fac{grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+.fac article{background:var(--bg);padding:1.8rem 1.4rem;display:grid;gap:.7rem;align-content:start;transition:background .3s}
+.fac article:hover{background:var(--card)}
+.fac svg{width:34px;height:34px;stroke:var(--accent);fill:none;stroke-width:1.2}
+.fac p{color:var(--muted);font-size:.92rem}
+.spa{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem;margin-bottom:2.4rem}
+.spa .ph{aspect-ratio:16/10}
+
+/* booking */
+.book{display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:start}
+form.panel,.summary{background:var(--card);border:1px solid var(--line);padding:clamp(1.2rem,3vw,2rem)}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:1.1rem}
+.fields .full{grid-column:1/-1}
+label{display:grid;gap:.4rem;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+[dir="rtl"] label{letter-spacing:0;font-size:.9rem}
+input,select{width:100%;min-width:0;background:var(--bg);color:var(--fg);border:1px solid var(--line);padding:.75rem .8rem;font:inherit;font-size:1rem;letter-spacing:0;text-transform:none;border-radius:0}
+input:focus,select:focus{border-color:var(--accent)}
+.stepper{display:grid;grid-template-columns:2.8rem 1fr 2.8rem;border:1px solid var(--line)}
+.stepper button{background:var(--bg);color:var(--accent-2);border:0;font-size:1.2rem;cursor:pointer}
+.stepper output{display:grid;place-items:center;font-size:1.05rem;color:var(--fg);letter-spacing:0;text-transform:none;font-variant-numeric:tabular-nums}
+.opts{display:flex;flex-wrap:wrap;gap:.6rem 1.4rem}
+.opts label{display:flex;align-items:center;gap:.5rem;text-transform:none;letter-spacing:0;font-size:.92rem;color:var(--fg)}
+.opts input{width:auto;accent-color:var(--gold)}
+.badge{display:inline-block;background:var(--accent);color:var(--on-accent);font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;padding:.2rem .6rem;font-weight:500}
+.summary{position:sticky;top:6rem}
+.summary dl{margin:1.2rem 0;display:grid;gap:.7rem}
+.summary dl div{display:flex;justify-content:space-between;gap:1rem;font-size:.95rem}
+.summary dt{color:var(--muted)}
+.summary dd{margin:0;font-variant-numeric:tabular-nums;text-align:end}
+.total{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;border-top:1px solid var(--line);padding-top:1rem;margin-top:.5rem}
+.total b{font-family:var(--font-display);font-size:2rem;font-weight:500;color:var(--accent-2);font-variant-numeric:tabular-nums}
+.msg{margin-top:1rem;padding:.9rem 1rem;border:1px solid var(--accent);font-size:.9rem;color:var(--fg)}
+.err{color:#e08a6a;font-size:.85rem;margin-top:.8rem;min-height:1.2em}
+
+/* gallery */
+.gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:11rem;gap:.8rem}
+.gal button{padding:0;border:0;cursor:zoom-in;display:block;width:100%;height:100%}
+.gal .ph{width:100%;height:100%}
+.gal .w2{grid-column:span 2}.gal .h2{grid-row:span 2}
+dialog{border:1px solid var(--gold);background:var(--ink);color:var(--ivory);padding:0;max-width:min(92vw,900px);width:100%}
+dialog::backdrop{background:rgba(0,0,0,.8)}
+dialog .ph{aspect-ratio:16/10}
+dialog .cap{display:flex;justify-content:space-between;align-items:center;padding:1rem 1.2rem;gap:1rem}
+
+/* contact */
+.contact{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(1.5rem,4vw,3rem)}
+.cl{display:grid;gap:1.2rem;margin-top:1.6rem}
+.cl div{display:grid;gap:.15rem}
+.cl small{font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--accent)}
+[dir="rtl"] .cl small{letter-spacing:0;font-size:.85rem}
+.cl span{direction:ltr;unicode-bidi:plaintext;display:inline-block}
+.copy{margin-inline-start:.6rem;background:none;border:1px solid var(--line);color:var(--muted);font:inherit;font-size:.72rem;padding:.1rem .5rem;cursor:pointer}
+.map{border:1px solid var(--line);background:var(--card);position:relative;min-height:22rem;overflow:hidden}
+.map svg{position:absolute;inset:0;width:100%;height:100%}
+.map .pin{position:absolute;inset-inline-start:1rem;bottom:1rem;background:var(--ink);color:var(--ivory);padding:.8rem 1rem;border:1px solid var(--gold);font-size:.85rem;max-width:calc(100% - 2rem)}
+.map .pin a{color:var(--gold-2)}
+
+footer{background:var(--ink);color:#bdb39b;padding-block:2.4rem;font-size:.82rem;border-top:1px solid var(--line)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem}
+
+@media (max-width:980px){
+  .rooms,.dine,.spa,.book,.contact,.split{grid-template-columns:1fr}
+  .fac{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .gal{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .summary{position:static}
+  .split .ph{aspect-ratio:16/10}
+  nav{position:fixed;inset-inline:0;top:calc(env(safe-area-inset-top,0px) + 6.7rem);background:var(--ink);border-bottom:1px solid var(--line);padding:1rem max(16px,env(safe-area-inset-left,0px));display:none}
+  nav.open{display:block}
+  nav ul{flex-direction:column;gap:.4rem}
+  nav a{display:block;padding:.6rem 0;font-size:.9rem}
+  .burger{display:block}
+  header .btn.nav-cta{display:none}
+}
+@media (max-width:520px){
+  .fields{grid-template-columns:1fr}
+  .amen{grid-template-columns:1fr}
+  .fac{grid-template-columns:1fr}
+  .gal{grid-auto-rows:9rem}
+  .logo span{font-size:1.05rem}
+  .lang button{padding:.35rem .45rem}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+
+<div class="demo" data-i18n="demo_bar"></div>
+
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="#home" aria-label="Cirta Grand Hotel">
+      <svg viewBox="0 0 32 32" fill="none" stroke="#c9a24b" stroke-width="1.2"><path d="M3 28h26M6 28V12l10-8 10 8v16M12 28V16h8v12M16 4v-2"/><path d="M10 12h12" /></svg>
+      <span>CIRTA GRAND</span>
+    </a>
+    <nav id="nav" aria-label="Main">
+      <ul>
+        <li><a href="#about" data-i18n="nav_about"></a></li>
+        <li><a href="#rooms" data-i18n="nav_rooms"></a></li>
+        <li><a href="#dining" data-i18n="nav_dining"></a></li>
+        <li><a href="#spa" data-i18n="nav_spa"></a></li>
+        <li><a href="#gallery" data-i18n="nav_gallery"></a></li>
+        <li><a href="#contact" data-i18n="nav_contact"></a></li>
+      </ul>
+    </nav>
+    <div class="tools">
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" data-lang="ar" lang="ar">عربية</button>
+        <button type="button" data-lang="fr" lang="fr">FR</button>
+        <button type="button" data-lang="en" lang="en">EN</button>
+      </div>
+      <a class="btn nav-cta" href="#booking" data-i18n="nav_book"></a>
+      <button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false">☰</button>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <svg class="skyline" viewBox="0 0 1200 300" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <defs><linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c9a24b" stop-opacity=".35"/><stop offset="1" stop-color="#c9a24b" stop-opacity="0"/></linearGradient></defs>
+    <path fill="url(#sk)" d="M0 300V210l60-10 40 30 70-60 50 20 50-50 70 40 90-30 60 50 80-70 70 40 70-20 60 40 90-50 60 30 80-20 60 40 60-30v230z"/>
+    <g stroke="#c9a24b" stroke-opacity=".6" fill="none" stroke-width="1.2"><path d="M470 300V150l40-60 40 60v150M510 90V60M430 300v-90h160v90"/><path d="M0 232C220 190 420 190 560 218S900 250 1200 190" /></g>
+  </svg>
+  <div class="wrap">
+    <div class="stars" aria-hidden="true">★ ★ ★ ★ ★</div>
+    <h1 data-i18n-html="hero_title"></h1>
+    <p class="sub" data-i18n="hero_sub"></p>
+    <div class="cta">
+      <a class="btn" href="#booking" data-i18n="cta_reserve"></a>
+      <a class="btn ghost" href="#rooms" data-i18n="cta_rooms"></a>
+    </div>
+    <div class="facts">
+      <div><b>120</b><span data-i18n="fact_rooms"></span></div>
+      <div><b>3</b><span data-i18n="fact_rest"></span></div>
+      <div><b>1</b><span data-i18n="fact_spa"></span></div>
+      <div><b>24/7</b><span data-i18n="fact_conc"></span></div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap split">
+    <div>
+      <div class="eyebrow" data-i18n="about_eye"></div>
+      <h2 data-i18n="about_title"></h2>
+      <p class="lead" data-i18n="about_p1"></p>
+      <p class="lead" data-i18n="about_p2"></p>
+      <ul class="amen" id="amen"></ul>
+    </div>
+    <div class="ph" style="--g:linear-gradient(160deg,#3a2c12,#14100a 55%,#6b5222)">
+      <svg class="motif" viewBox="0 0 400 500" fill="none" stroke="#e3c677" stroke-width="1" aria-hidden="true"><path d="M0 500V300l60-40 40 30 60-70 60 50 60-80 60 60 60-30v280zM200 220V120M185 140h30M170 500V380h60v120"/><circle cx="310" cy="90" r="34"/></svg>
+      <span class="tag" data-i18n="ph_label"></span>
+    </div>
+  </div>
+</section>
+
+<section id="rooms" class="band-2">
+  <div class="wrap">
+    <div class="head"><div class="eyebrow" data-i18n="rooms_eye"></div><h2 data-i18n="rooms_title"></h2><p class="lead" data-i18n="rooms_lead"></p></div>
+    <div class="grid rooms" id="roomGrid"></div>
+  </div>
+</section>
+
+<section id="dining">
+  <div class="wrap">
+    <div class="head"><div class="eyebrow" data-i18n="dine_eye"></div><h2 data-i18n="dine_title"></h2><p class="lead" data-i18n="dine_lead"></p></div>
+    <div class="grid dine" id="dineGrid"></div>
+    <p class="note" data-i18n="dine_note"></p>
+  </div>
+</section>
+
+<section id="spa" class="band-2">
+  <div class="wrap">
+    <div class="head"><div class="eyebrow" data-i18n="spa_eye"></div><h2 data-i18n="spa_title"></h2><p class="lead" data-i18n="spa_lead"></p></div>
+    <div class="spa">
+      <div class="ph" style="--g:linear-gradient(140deg,#17332f,#0b0a08 60%,#3a5a4e)"><svg class="motif" viewBox="0 0 400 250" fill="none" stroke="#e3c677" stroke-width="1" aria-hidden="true"><path d="M0 170c50-20 100 20 150 0s100-20 150 0 70 10 100 0M0 200c50-20 100 20 150 0s100-20 150 0 70 10 100 0M0 230c50-20 100 20 150 0s100-20 150 0 70 10 100 0"/></svg><span class="tag" data-i18n="ph_label"></span></div>
+      <div class="ph" style="--g:linear-gradient(140deg,#2c2418,#0b0a08 60%,#5b4420)"><svg class="motif" viewBox="0 0 400 250" fill="none" stroke="#e3c677" stroke-width="1" aria-hidden="true"><circle cx="200" cy="125" r="70"/><circle cx="200" cy="125" r="45"/><path d="M60 125h280M200 20v210"/></svg><span class="tag" data-i18n="ph_label"></span></div>
+    </div>
+    <div class="grid fac" id="facGrid"></div>
+  </div>
+</section>
+
+<section id="booking">
+  <div class="wrap">
+    <div class="head">
+      <div class="eyebrow" data-i18n="book_eye"></div>
+      <h2 data-i18n="book_title"></h2>
+      <p class="lead"><span class="badge" data-i18n="demo_badge"></span>&nbsp; <span data-i18n="book_lead"></span></p>
+    </div>
+    <div class="book">
+      <form class="panel" id="bookForm" novalidate>
+        <div class="fields">
+          <label for="cin"><span data-i18n="f_in"></span><input type="date" id="cin" required></label>
+          <label for="cout"><span data-i18n="f_out"></span><input type="date" id="cout" required></label>
+          <label for="room" class="full"><span data-i18n="f_room"></span><select id="room"></select></label>
+          <label><span data-i18n="f_adults"></span>
+            <span class="stepper"><button type="button" data-step="adults" data-d="-1" aria-label="-">−</button><output id="adultsOut">2</output><button type="button" data-step="adults" data-d="1" aria-label="+">+</button></span></label>
+          <label><span data-i18n="f_children"></span>
+            <span class="stepper"><button type="button" data-step="children" data-d="-1" aria-label="-">−</button><output id="childrenOut">0</output><button type="button" data-step="children" data-d="1" aria-label="+">+</button></span></label>
+          <div class="full"><label style="margin-bottom:.6rem"><span data-i18n="f_extras"></span></label>
+            <div class="opts">
+              <label for="x_bf"><input type="checkbox" id="x_bf" data-price="4500"><span data-i18n="x_bf"></span></label>
+              <label for="x_tr"><input type="checkbox" id="x_tr" data-price="6000"><span data-i18n="x_tr"></span></label>
+              <label for="x_spa"><input type="checkbox" id="x_spa" data-price="12000"><span data-i18n="x_spa"></span></label>
+            </div></div>
+          <label for="gname" class="full"><span data-i18n="f_name"></span><input type="text" id="gname" autocomplete="off"></label>
+        </div>
+        <div class="err" id="err" role="alert"></div>
+        <button class="btn" type="submit" style="margin-top:.6rem;width:100%" data-i18n="f_submit"></button>
+        <div class="msg" id="done" hidden></div>
+      </form>
+      <aside class="summary" aria-live="polite">
+        <span class="badge" data-i18n="demo_badge"></span>
+        <h3 style="margin-top:.9rem" data-i18n="sum_title"></h3>
+        <dl>
+          <div><dt data-i18n="sum_room"></dt><dd id="sRoom">—</dd></div>
+          <div><dt data-i18n="sum_nights"></dt><dd id="sNights">—</dd></div>
+          <div><dt data-i18n="sum_rate"></dt><dd id="sRate">—</dd></div>
+          <div><dt data-i18n="sum_extras"></dt><dd id="sExtras">—</dd></div>
+          <div><dt data-i18n="sum_guests"></dt><dd id="sGuests">—</dd></div>
+        </dl>
+        <div class="total"><span data-i18n="sum_total"></span><b id="sTotal">—</b></div>
+        <p class="note" data-i18n="sum_note"></p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section id="gallery" class="band-2">
+  <div class="wrap">
+    <div class="head"><div class="eyebrow" data-i18n="gal_eye"></div><h2 data-i18n="gal_title"></h2><p class="lead" data-i18n="gal_lead"></p></div>
+    <div class="gal" id="galGrid"></div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap contact">
+    <div>
+      <div class="eyebrow" data-i18n="con_eye"></div>
+      <h2 data-i18n="con_title"></h2>
+      <p class="lead" data-i18n="con_lead"></p>
+      <div class="cl">
+        <div><small data-i18n="c_addr"></small><span data-i18n="c_addr_v" style="direction:inherit"></span></div>
+        <div><small data-i18n="c_phone"></small><p><span id="ph">+213 XX XX XX XX XX</span><button class="copy" type="button" data-copy="ph" data-i18n="copy"></button></p></div>
+        <div><small data-i18n="c_mail"></small><p><span id="ml">contact@cirta-grand.example</span><button class="copy" type="button" data-copy="ml" data-i18n="copy"></button></p></div>
+        <div><small>WhatsApp</small><p><span id="wa">+213 XX XX XX XX XX</span><button class="copy" type="button" data-copy="wa" data-i18n="copy"></button></p></div>
+        <p class="note" data-i18n="c_note"></p>
+      </div>
+    </div>
+    <div class="map" role="img" aria-label="Constantine">
+      <svg viewBox="0 0 600 440" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <rect width="600" height="440" fill="var(--card)"/>
+        <g fill="none" stroke="var(--line)" stroke-width="1"><path d="M0 60H600M0 140H600M0 220H600M0 300H600M0 380H600M80 0V440M200 0V440M320 0V440M440 0V440M560 0V440"/></g>
+        <path d="M-10 230C100 180 170 260 260 210S380 130 470 190 580 260 620 230" fill="none" stroke="var(--accent)" stroke-opacity=".5" stroke-width="22" stroke-linecap="round"/>
+        <path d="M-10 230C100 180 170 260 260 210S380 130 470 190 580 260 620 230" fill="none" stroke="var(--bg)" stroke-width="6"/>
+        <path d="M230 130L252 290M200 250L330 170" stroke="var(--accent)" stroke-width="1.5" stroke-dasharray="4 5"/>
+        <circle cx="300" cy="215" r="26" fill="var(--accent)" fill-opacity=".18"/><circle cx="300" cy="215" r="8" fill="var(--accent)"/>
+      </svg>
+      <div class="pin"><b>Constantine</b> · 36.365° N, 6.615° E<br><a href="https://www.openstreetmap.org/?mlat=36.365&mlon=6.615#map=13/36.365/6.615" target="_blank" rel="noopener" data-i18n="map_open"></a></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><span>© <span id="yr"></span> Cirta Grand Hotel</span><span data-i18n="foot"></span></div></footer>
+
+<dialog id="lb"><div class="ph" id="lbImg"><span class="tag" data-i18n="ph_label"></span></div><div class="cap"><span id="lbCap"></span><button class="btn ghost" type="button" id="lbClose" data-i18n="close"></button></div></dialog>
+
+<script>
+(function(){
+"use strict";
+var LS=null;try{LS=window.localStorage}catch(e){}
+var T={
+fr:{
+demo_bar:"Site de démonstration · Hôtel fictif · Prix, photos et coordonnées sont des exemples",
+nav_about:"L'hôtel",nav_rooms:"Chambres",nav_dining:"Restaurants",nav_spa:"Spa",nav_gallery:"Galerie",nav_contact:"Contact",nav_book:"Réserver",
+hero_title:"Le Rocher, <em>en grand</em> style",
+hero_sub:"Un hôtel cinq étoiles imaginé au-dessus des gorges du Rhumel, entre pierre, or et lumière de fin de journée.",
+cta_reserve:"Réserver un séjour",cta_rooms:"Voir les chambres",
+fact_rooms:"Chambres et suites",fact_rest:"Restaurants",fact_spa:"Spa et piscine",fact_conc:"Conciergerie",
+about_eye:"L'hôtel",about_title:"Une adresse pensée pour la ville des ponts",
+about_p1:"Cirta Grand Hotel est un concept fictif. Il s'inspire de Constantine, ancienne Cirta, ville perchée sur son rocher et reliée par ses ponts suspendus.",
+about_p2:"Situé dans l'esprit du centre-ville, à quelques minutes des gorges, de la vieille ville et des grandes avenues, il combine hospitalité algérienne et standards internationaux.",
+ph_label:"Photo à remplacer",
+rooms_eye:"Chambres et suites",rooms_title:"Dormir au-dessus des gorges",rooms_lead:"Quatre catégories. Les tarifs affichés sont des exemples de démonstration, pas des prix réels.",
+night:"/ nuit",from:"À partir de",demo_rate:"Tarif démo",
+dine_eye:"Restaurants",dine_title:"Trois tables, trois façons de dîner",dine_lead:"Cuisine algérienne contemporaine, brasserie internationale et salon de thé pour finir la journée.",
+dine_note:"Menus et prix d'exemple. Aucun menu réel n'est représenté.",
+spa_eye:"Spa et services",spa_title:"Prendre le temps",spa_lead:"Un espace bien-être de 1 200 m² (exemple) et des services pensés pour les séjours d'affaires comme de détente.",
+book_eye:"Réservation",book_title:"Estimez votre séjour",demo_badge:"Démo",
+book_lead:"Cette interface calcule une estimation avec des tarifs d'exemple. Elle n'envoie rien et ne réserve aucune chambre.",
+f_in:"Arrivée",f_out:"Départ",f_room:"Chambre",f_adults:"Adultes",f_children:"Enfants",f_extras:"Options",x_bf:"Petit-déjeuner (par nuit)",x_tr:"Transfert (aller simple)",x_spa:"Accès spa (séjour)",f_name:"Nom (facultatif)",f_submit:"Voir le récapitulatif",
+sum_title:"Estimation",sum_room:"Chambre",sum_nights:"Nuits",sum_rate:"Tarif par nuit",sum_extras:"Options",sum_guests:"Voyageurs",sum_total:"Total estimé",
+sum_note:"Estimation de démonstration, hors taxes. Aucun paiement, aucune disponibilité réelle.",
+err_dates:"Choisissez une date de départ postérieure à la date d'arrivée.",err_cap:"Cette catégorie accueille au maximum {n} personnes.",
+done:"Récapitulatif de démonstration prêt{name}. Aucune réservation n'a été faite et aucune donnée n'a été envoyée.",
+gal_eye:"Galerie",gal_title:"Ambiances",gal_lead:"Emplacements prévus pour la photographie professionnelle de l'hôtel.",close:"Fermer",
+con_eye:"Contact",con_title:"Venir nous voir",con_lead:"Les coordonnées ci-dessous sont des espaces réservés. Remplacez-les par les informations officielles.",
+c_addr:"Adresse",c_addr_v:"Centre-ville, Constantine, Algérie (adresse exacte à renseigner)",c_phone:"Téléphone",c_mail:"E-mail",copy:"Copier",
+c_note:"Numéros et adresse e-mail fictifs. Aucun contact réel n'est utilisé.",map_open:"Ouvrir la ville sur OpenStreetMap",
+foot:"Projet de démonstration. Aucune affiliation avec une chaîne hôtelière.",
+guests:"{a} adulte(s), {c} enfant(s)",nights_n:"{n} nuit(s)",none:"Aucune",
+amen:["Wi-Fi haut débit","Salles de réunion","Parking surveillé","Navette aéroport","Piscine intérieure","Conciergerie 24h/24"]
+},
+en:{
+demo_bar:"Demonstration site · Fictional hotel · Prices, photos and contact details are samples",
+nav_about:"Hotel",nav_rooms:"Rooms",nav_dining:"Dining",nav_spa:"Spa",nav_gallery:"Gallery",nav_contact:"Contact",nav_book:"Book",
+hero_title:"The Rock, <em>in grand</em> style",
+hero_sub:"A five-star hotel imagined above the Rhumel gorges, in stone, gold and late-afternoon light.",
+cta_reserve:"Reserve a stay",cta_rooms:"View rooms",
+fact_rooms:"Rooms and suites",fact_rest:"Restaurants",fact_spa:"Spa and pool",fact_conc:"Concierge",
+about_eye:"The hotel",about_title:"An address made for the city of bridges",
+about_p1:"Cirta Grand Hotel is a fictional concept. It draws on Constantine, ancient Cirta, a city perched on its rock and joined by suspension bridges.",
+about_p2:"Set in the spirit of the city centre, minutes from the gorges, the old town and the main avenues, it pairs Algerian hospitality with international standards.",
+ph_label:"Photo placeholder",
+rooms_eye:"Rooms and suites",rooms_title:"Sleep above the gorges",rooms_lead:"Four categories. Rates shown are demonstration samples, not real prices.",
+night:"/ night",from:"From",demo_rate:"Demo rate",
+dine_eye:"Restaurants",dine_title:"Three tables, three ways to dine",dine_lead:"Contemporary Algerian cuisine, an international brasserie and a tea salon to close the day.",
+dine_note:"Sample menus and prices. No real menu is represented.",
+spa_eye:"Spa and services",spa_title:"Take your time",spa_lead:"A sample 1,200 m² wellness area and services designed for business and leisure stays.",
+book_eye:"Reservations",book_title:"Estimate your stay",demo_badge:"Demo",
+book_lead:"This interface calculates an estimate from sample rates. It sends nothing and books no room.",
+f_in:"Check-in",f_out:"Check-out",f_room:"Room",f_adults:"Adults",f_children:"Children",f_extras:"Extras",x_bf:"Breakfast (per night)",x_tr:"Transfer (one way)",x_spa:"Spa access (stay)",f_name:"Name (optional)",f_submit:"Show summary",
+sum_title:"Estimate",sum_room:"Room",sum_nights:"Nights",sum_rate:"Rate per night",sum_extras:"Extras",sum_guests:"Guests",sum_total:"Estimated total",
+sum_note:"Demonstration estimate, excluding taxes. No payment and no real availability.",
+err_dates:"Choose a check-out date after the check-in date.",err_cap:"This category sleeps {n} guests at most.",
+done:"Demo summary ready{name}. No booking was made and no data was sent.",
+gal_eye:"Gallery",gal_title:"Moods",gal_lead:"Slots reserved for the hotel's professional photography.",close:"Close",
+con_eye:"Contact",con_title:"Come and visit",con_lead:"The details below are placeholders. Replace them with the official information.",
+c_addr:"Address",c_addr_v:"City centre, Constantine, Algeria (exact address to be added)",c_phone:"Phone",c_mail:"Email",copy:"Copy",
+c_note:"Fictional numbers and email. No real contact is used.",map_open:"Open the city on OpenStreetMap",
+foot:"Demonstration project. Not affiliated with any hotel chain.",
+guests:"{a} adult(s), {c} child(ren)",nights_n:"{n} night(s)",none:"None",
+amen:["High-speed Wi-Fi","Meeting rooms","Secure parking","Airport shuttle","Indoor pool","24-hour concierge"]
+},
+ar:{
+demo_bar:"موقع تجريبي · فندق خيالي · الأسعار والصور وبيانات الاتصال مجرد أمثلة",
+nav_about:"الفندق",nav_rooms:"الغرف",nav_dining:"المطاعم",nav_spa:"السبا",nav_gallery:"المعرض",nav_contact:"اتصل بنا",nav_book:"احجز",
+hero_title:"الصخرة، <em>بأسلوب فاخر</em>",
+hero_sub:"فندق خمس نجوم متخيَّل فوق مضايق الرمال، من الحجر والذهب وضوء نهاية النهار.",
+cta_reserve:"احجز إقامتك",cta_rooms:"شاهد الغرف",
+fact_rooms:"غرفة وجناح",fact_rest:"مطاعم",fact_spa:"سبا ومسبح",fact_conc:"خدمة الكونسيرج",
+about_eye:"الفندق",about_title:"عنوان صُمّم لمدينة الجسور",
+about_p1:"فندق سيرتا غراند فكرة خيالية. استلهمناه من قسنطينة، سيرتا القديمة، المدينة المعلقة على صخرتها والمربوطة بجسورها المعلقة.",
+about_p2:"في روح وسط المدينة، على بعد دقائق من المضايق والمدينة القديمة والشوارع الكبرى، يجمع بين الضيافة الجزائرية والمعايير العالمية.",
+ph_label:"مكان الصورة",
+rooms_eye:"الغرف والأجنحة",rooms_title:"نم فوق المضايق",rooms_lead:"أربع فئات. الأسعار المعروضة أمثلة تجريبية وليست أسعارا حقيقية.",
+night:"/ ليلة",from:"ابتداءً من",demo_rate:"سعر تجريبي",
+dine_eye:"المطاعم",dine_title:"ثلاث طاولات وثلاث تجارب",dine_lead:"مطبخ جزائري معاصر، ومطعم عالمي، وصالون شاي لختام اليوم.",
+dine_note:"قوائم وأسعار تجريبية. لا يُمثَّل أي منيو حقيقي.",
+spa_eye:"السبا والخدمات",spa_title:"خذ وقتك",spa_lead:"فضاء عافية بمساحة 1200 م² (مثال) وخدمات مناسبة لإقامات العمل والاستجمام.",
+book_eye:"الحجز",book_title:"قدّر تكلفة إقامتك",demo_badge:"تجريبي",
+book_lead:"هذه الواجهة تحسب تقديرا بأسعار تجريبية. لا ترسل شيئا ولا تحجز أي غرفة.",
+f_in:"تاريخ الوصول",f_out:"تاريخ المغادرة",f_room:"الغرفة",f_adults:"البالغون",f_children:"الأطفال",f_extras:"خيارات إضافية",x_bf:"الفطور (لكل ليلة)",x_tr:"النقل (اتجاه واحد)",x_spa:"دخول السبا (للإقامة)",f_name:"الاسم (اختياري)",f_submit:"عرض الملخص",
+sum_title:"التقدير",sum_room:"الغرفة",sum_nights:"الليالي",sum_rate:"السعر لليلة",sum_extras:"الخيارات",sum_guests:"النزلاء",sum_total:"المجموع التقديري",
+sum_note:"تقدير تجريبي دون ضرائب. لا دفع ولا توفر حقيقي للغرف.",
+err_dates:"اختر تاريخ مغادرة بعد تاريخ الوصول.",err_cap:"هذه الفئة تتسع لـ {n} أشخاص كحد أقصى.",
+done:"الملخص التجريبي جاهز{name}. لم يتم أي حجز ولم تُرسل أي بيانات.",
+gal_eye:"المعرض",gal_title:"أجواء",gal_lead:"أماكن مخصصة للتصوير الاحترافي للفندق.",close:"إغلاق",
+con_eye:"اتصل بنا",con_title:"زورونا",con_lead:"البيانات أدناه مجرد أماكن محجوزة. استبدلها بالمعلومات الرسمية.",
+c_addr:"العنوان",c_addr_v:"وسط المدينة، قسنطينة، الجزائر (العنوان الدقيق يُضاف لاحقا)",c_phone:"الهاتف",c_mail:"البريد الإلكتروني",copy:"نسخ",
+c_note:"أرقام وبريد وهمية. لا يُستخدم أي اتصال حقيقي.",map_open:"افتح المدينة على OpenStreetMap",
+foot:"مشروع تجريبي. لا ارتباط بأي سلسلة فنادق.",
+guests:"{a} بالغ، {c} طفل",nights_n:"{n} ليلة",none:"لا شيء",
+amen:["واي فاي عالي السرعة","قاعات اجتماعات","موقف سيارات آمن","نقل من المطار","مسبح داخلي","كونسيرج على مدار الساعة"]
+}};
+
+var ROOMS=[
+ {id:"deluxe",rate:28000,cap:3,g:["linear-gradient(135deg,#3b2d14,#0f0c07)","linear-gradient(135deg,#4a3a1b,#1a140a)","linear-gradient(135deg,#2c2314,#0b0a08)"],
+  n:{fr:"Chambre Deluxe",en:"Deluxe Room",ar:"غرفة ديلوكس"},
+  d:{fr:"35 m², lit king, bureau, salle de bain en marbre et vue sur la ville.",en:"35 m², king bed, desk, marble bathroom and city views.",ar:"35 م²، سرير كينغ، مكتب، حمام رخامي وإطلالة على المدينة."}},
+ {id:"executive",rate:42000,cap:3,g:["linear-gradient(135deg,#4a3a1b,#0f0c07)","linear-gradient(135deg,#3b2d14,#1d160b)","linear-gradient(135deg,#5b4420,#0b0a08)"],
+  n:{fr:"Chambre Executive",en:"Executive Room",ar:"غرفة تنفيذية"},
+  d:{fr:"45 m², salon séparé, accès au salon exécutif et vue sur les gorges.",en:"45 m², separate lounge, executive lounge access and gorge views.",ar:"45 م²، ركن جلوس منفصل، دخول الصالون التنفيذي وإطلالة على المضايق."}},
+ {id:"rhumel",rate:70000,cap:4,g:["linear-gradient(135deg,#5b4420,#14100a)","linear-gradient(135deg,#6b5222,#1a140a)","linear-gradient(135deg,#3b2d14,#0b0a08)"],
+  n:{fr:"Suite Rhumel",en:"Rhumel Suite",ar:"جناح الرمال"},
+  d:{fr:"80 m², chambre et salon, terrasse privée face au canyon, service majordome.",en:"80 m², bedroom and living room, private terrace facing the canyon, butler service.",ar:"80 م²، غرفة نوم وصالون، شرفة خاصة تطل على الوادي، خدمة بتلر."}},
+ {id:"cirta",rate:150000,cap:5,g:["linear-gradient(135deg,#7a5f27,#14100a)","linear-gradient(135deg,#5b4420,#0b0a08)","linear-gradient(135deg,#6b5222,#1d160b)"],
+  n:{fr:"Suite Cirta",en:"Cirta Suite",ar:"جناح سيرتا"},
+  d:{fr:"160 m², deux chambres, salle à manger, bibliothèque et vue panoramique.",en:"160 m², two bedrooms, dining room, library and panoramic views.",ar:"160 م²، غرفتا نوم، غرفة طعام، مكتبة وإطلالة بانورامية."}}
+];
+var VENUES=[
+ {g:"linear-gradient(140deg,#4a2c14,#0b0a08)",n:{fr:"Dar El Bey",en:"Dar El Bey",ar:"دار الباي"},t:{fr:"Cuisine algérienne contemporaine",en:"Contemporary Algerian cuisine",ar:"مطبخ جزائري معاصر"},h:{fr:"Dîner · 19h – 23h",en:"Dinner · 7 pm – 11 pm",ar:"العشاء · 19:00 – 23:00"},
+  m:[{fr:"Chorba frik",en:"Chorba frik",ar:"شربة فريك",p:1400},{fr:"Agneau aux abricots",en:"Lamb with apricots",ar:"لحم بالمشمش",p:3800},{fr:"Makroud revisité",en:"Reimagined makroud",ar:"مقروض عصري",p:1200}]},
+ {g:"linear-gradient(140deg,#2b2b2b,#0b0a08)",n:{fr:"Brasserie Rhumel",en:"Rhumel Brasserie",ar:"براسري الرمال"},t:{fr:"Cuisine internationale, buffet",en:"International cuisine, buffet",ar:"مطبخ عالمي، بوفيه"},h:{fr:"Petit-déjeuner et déjeuner · 6h30 – 15h",en:"Breakfast and lunch · 6:30 am – 3 pm",ar:"الفطور والغداء · 06:30 – 15:00"},
+  m:[{fr:"Buffet petit-déjeuner",en:"Breakfast buffet",ar:"بوفيه الفطور",p:4500},{fr:"Filet de loup de mer",en:"Sea bass fillet",ar:"فيليه قاروس",p:3600},{fr:"Salade César",en:"Caesar salad",ar:"سلطة سيزر",p:1800}]},
+ {g:"linear-gradient(140deg,#3a2c12,#0b0a08)",n:{fr:"Salon Ahmed Bey",en:"Ahmed Bey Lounge",ar:"صالون أحمد باي"},t:{fr:"Thé, pâtisseries et cocktails sans alcool",en:"Tea, pastries and mocktails",ar:"شاي، حلويات ومشروبات منعشة"},h:{fr:"Tous les jours · 10h – 1h",en:"Daily · 10 am – 1 am",ar:"يوميا · 10:00 – 01:00"},
+  m:[{fr:"Thé à la menthe",en:"Mint tea",ar:"شاي بالنعناع",p:700},{fr:"Assortiment de pâtisseries",en:"Pastry selection",ar:"تشكيلة حلويات",p:1600},{fr:"Citronnade safran",en:"Saffron lemonade",ar:"عصير ليمون بالزعفران",p:900}]}
+];
+var FAC=[
+ {n:{fr:"Spa et hammam",en:"Spa and hammam",ar:"سبا وحمام"},d:{fr:"Soins, massages, hammam traditionnel et salles de repos.",en:"Treatments, massages, traditional hammam and quiet rooms.",ar:"علاجات وتدليك وحمام تقليدي وغرف استرخاء."},i:'<path d="M12 3c3 4 5 6 5 9a5 5 0 0 1-10 0c0-3 2-5 5-9zM5 21h14"/>'},
+ {n:{fr:"Salle de sport",en:"Fitness center",ar:"نادي رياضي"},d:{fr:"Équipement cardio et musculation, coach sur rendez-vous.",en:"Cardio and strength equipment, coach by appointment.",ar:"أجهزة كارديو وقوة، ومدرب بموعد."},i:'<path d="M3 9v6M6 7v10M18 7v10M21 9v6M6 12h12"/>'},
+ {n:{fr:"Piscine intérieure",en:"Indoor pool",ar:"مسبح داخلي"},d:{fr:"Bassin chauffé de 20 m, ouvert toute l'année.",en:"Heated 20 m pool, open all year.",ar:"مسبح مدفأ بطول 20 م، مفتوح طوال العام."},i:'<path d="M3 16c3-2 6 2 9 0s6-2 9 0M3 20c3-2 6 2 9 0s6-2 9 0M8 12V5a2 2 0 0 1 4 0M14 12V5"/>'},
+ {n:{fr:"Salles de réunion",en:"Meeting rooms",ar:"قاعات اجتماعات"},d:{fr:"Salons modulables jusqu'à 300 personnes (exemple).",en:"Flexible rooms for up to 300 guests (sample).",ar:"قاعات مرنة تتسع حتى 300 شخص (مثال)."},i:'<rect x="3" y="5" width="18" height="12" rx="1"/><path d="M8 21h8M12 17v4"/>'},
+ {n:{fr:"Navette aéroport",en:"Airport shuttle",ar:"نقل من المطار"},d:{fr:"Transfert privé sur demande.",en:"Private transfer on request.",ar:"نقل خاص عند الطلب."},i:'<path d="M3 15l18-6-6 12-3-5-9-1z"/>'},
+ {n:{fr:"Conciergerie",en:"Concierge",ar:"كونسيرج"},d:{fr:"Visites, billets, restaurants et conseils locaux.",en:"Tours, tickets, restaurants and local advice.",ar:"جولات، تذاكر، مطاعم ونصائح محلية."},i:'<circle cx="12" cy="9" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/>'},
+ {n:{fr:"Parking surveillé",en:"Secure parking",ar:"موقف آمن"},d:{fr:"Places couvertes, service voiturier.",en:"Covered spaces, valet service.",ar:"أماكن مغطاة وخدمة صف السيارات."},i:'<rect x="4" y="4" width="16" height="16" rx="2"/><path d="M10 16V8h3a2.5 2.5 0 0 1 0 5h-3"/>'},
+ {n:{fr:"Salon de coiffure",en:"Salon",ar:"صالون"},d:{fr:"Coiffure et soins beauté sur réservation.",en:"Hair and beauty by reservation.",ar:"تصفيف وعناية بالجمال بالحجز."},i:'<path d="M6 4l12 16M18 4L6 20"/>'}
+];
+var GAL=[
+ {c:"w2 h2",g:"linear-gradient(140deg,#6b5222,#0b0a08)",n:{fr:"Façade au crépuscule",en:"Façade at dusk",ar:"الواجهة عند الغروب"}},
+ {c:"",g:"linear-gradient(140deg,#3b2d14,#14100a)",n:{fr:"Lobby",en:"Lobby",ar:"البهو"}},
+ {c:"",g:"linear-gradient(140deg,#17332f,#0b0a08)",n:{fr:"Piscine",en:"Pool",ar:"المسبح"}},
+ {c:"w2",g:"linear-gradient(140deg,#4a2c14,#0b0a08)",n:{fr:"Dar El Bey",en:"Dar El Bey",ar:"دار الباي"}},
+ {c:"",g:"linear-gradient(140deg,#5b4420,#14100a)",n:{fr:"Suite Rhumel",en:"Rhumel Suite",ar:"جناح الرمال"}},
+ {c:"h2",g:"linear-gradient(160deg,#2c2418,#0b0a08)",n:{fr:"Salon de thé",en:"Tea lounge",ar:"صالون الشاي"}},
+ {c:"",g:"linear-gradient(140deg,#3a2c12,#1a140a)",n:{fr:"Spa",en:"Spa",ar:"السبا"}},
+ {c:"w2",g:"linear-gradient(140deg,#7a5f27,#0b0a08)",n:{fr:"Vue sur les gorges",en:"Gorge view",ar:"إطلالة على المضايق"}}
+];
+
+var $=function(s,r){return (r||document).querySelector(s)}, $$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+var lang="fr";
+try{var sv=LS&&LS.getItem("cirta-lang");if(sv&&T[sv])lang=sv;else{var nl=(navigator.language||"fr").slice(0,2);if(T[nl])lang=nl}}catch(e){}
+var state={adults:2,children:0,thumb:{}};
+
+function fmt(n){return new Intl.NumberFormat(lang==="ar"?"ar-DZ-u-nu-latn":lang==="en"?"en-GB":"fr-DZ",{maximumFractionDigits:0}).format(n)+" DZD"}
+function tr(k,o){var s=T[lang][k]||T.fr[k]||k;if(o)for(var x in o)s=s.replace("{"+x+"}",o[x]);return s}
+var motif='<svg class="motif" viewBox="0 0 400 250" fill="none" stroke="#e3c677" stroke-width="1" aria-hidden="true"><path d="M0 250V170l50-30 40 20 60-50 50 40 50-60 60 50 50-30 40 30v110zM170 250v-70h50v70"/></svg>';
+
+function renderStatic(){
+  $("#amen").innerHTML=T[lang].amen.map(function(a){return "<li>"+a+"</li>"}).join("");
+  $("#roomGrid").innerHTML=ROOMS.map(function(r){var ti=state.thumb[r.id]||0;
+    return '<article class="room"><div class="ph" style="--g:'+r.g[ti]+'">'+motif+'<span class="tag">'+tr("ph_label")+'</span></div><div class="body"><h3>'+r.n[lang]+'</h3><p style="color:var(--muted)">'+r.d[lang]+'</p><div class="thumbs" role="group">'+r.g.map(function(g,i){return '<button type="button" style="--g:'+g+'" data-room="'+r.id+'" data-i="'+i+'" aria-pressed="'+(i===ti)+'" aria-label="'+(i+1)+'"></button>'}).join("")+'</div><div class="price"><div><small>'+tr("from")+' · '+tr("demo_rate")+'</small><b>'+fmt(r.rate)+'</b> <small style="display:inline">'+tr("night")+'</small></div><a class="btn ghost" href="#booking" data-pick="'+r.id+'">'+tr("nav_book")+'</a></div></div></article>'}).join("");
+  $("#dineGrid").innerHTML=VENUES.map(function(v){
+    return '<article class="venue"><div class="ph" style="--g:'+v.g+'">'+motif+'<span class="tag">'+tr("ph_label")+'</span></div><div class="body"><h3>'+v.n[lang]+'</h3><p style="color:var(--muted)">'+v.t[lang]+'</p><div class="hours">'+v.h[lang]+'</div><ul class="menu">'+v.m.map(function(m){return '<li><span>'+m[lang]+'</span><i></i><span>'+fmt(m.p)+'</span></li>'}).join("")+'</ul></div></article>'}).join("");
+  $("#facGrid").innerHTML=FAC.map(function(f){return '<article><svg viewBox="0 0 24 24" aria-hidden="true">'+f.i+'</svg><h3>'+f.n[lang]+'</h3><p>'+f.d[lang]+'</p></article>'}).join("");
+  $("#galGrid").innerHTML=GAL.map(function(g,i){return '<button type="button" class="'+g.c+'" data-g="'+i+'" aria-label="'+g.n[lang]+'"><div class="ph" style="--g:'+g.g+'">'+motif+'<span class="tag">'+g.n[lang]+'</span></div></button>'}).join("");
+  var sel=$("#room"),cur=sel.value||"deluxe";
+  sel.innerHTML=ROOMS.map(function(r){return '<option value="'+r.id+'">'+r.n[lang]+" · "+fmt(r.rate)+" "+tr("night")+"</option>"}).join("");
+  sel.value=cur;
+}
+function applyLang(){
+  var d=document.documentElement;d.lang=lang;d.dir=lang==="ar"?"rtl":"ltr";
+  $$("[data-i18n]").forEach(function(e){e.textContent=tr(e.getAttribute("data-i18n"))});
+  $$("[data-i18n-html]").forEach(function(e){e.innerHTML=tr(e.getAttribute("data-i18n-html"))});
+  $$(".lang button").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.lang===lang)});
+  document.title="Cirta Grand Hotel";
+  renderStatic();update();
+}
+
+/* booking */
+function iso(d){return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")}
+var cin=$("#cin"),cout=$("#cout");
+(function(){var t=new Date(),a=new Date(t.getFullYear(),t.getMonth(),t.getDate()+14),b=new Date(a.getFullYear(),a.getMonth(),a.getDate()+3);
+  cin.min=iso(t);cin.value=iso(a);cout.min=iso(a);cout.value=iso(b)})();
+function nights(){var a=new Date(cin.value),b=new Date(cout.value);if(isNaN(a)||isNaN(b))return 0;return Math.round((b-a)/864e5)}
+function calc(){
+  var r=ROOMS.filter(function(x){return x.id===$("#room").value})[0],n=nights(),ex=0,labels=[];
+  var bf=$("#x_bf"),tf=$("#x_tr"),sp=$("#x_spa");
+  if(bf.checked){ex+=4500*Math.max(n,0);labels.push(tr("x_bf").replace(/ \(.*\)/,""))}
+  if(tf.checked){ex+=6000;labels.push(tr("x_tr").replace(/ \(.*\)/,""))}
+  if(sp.checked){ex+=12000;labels.push(tr("x_spa").replace(/ \(.*\)/,""))}
+  return {r:r,n:n,ex:ex,labels:labels,total:r.rate*Math.max(n,0)+ex};
+}
+function update(){
+  var c=calc();
+  $("#adultsOut").textContent=state.adults;$("#childrenOut").textContent=state.children;
+  $("#sRoom").textContent=c.r.n[lang];
+  $("#sNights").textContent=c.n>0?tr("nights_n",{n:c.n}):"—";
+  $("#sRate").textContent=fmt(c.r.rate);
+  $("#sExtras").textContent=c.labels.length?fmt(c.ex):tr("none");
+  $("#sGuests").textContent=tr("guests",{a:state.adults,c:state.children});
+  $("#sTotal").textContent=c.n>0?fmt(c.total):"—";
+}
+cin.addEventListener("change",function(){cout.min=cin.value;if(nights()<=0){var d=new Date(cin.value);d.setDate(d.getDate()+1);cout.value=iso(d)}update()});
+cout.addEventListener("change",update);
+$("#room").addEventListener("change",update);
+$$("#bookForm input[type=checkbox]").forEach(function(i){i.addEventListener("change",update)});
+$$("[data-step]").forEach(function(b){b.addEventListener("click",function(){
+  var k=b.dataset.step,d=+b.dataset.d,v=state[k]+d;
+  if(k==="adults")v=Math.min(Math.max(v,1),6);else v=Math.min(Math.max(v,0),4);
+  state[k]=v;update()})});
+$("#bookForm").addEventListener("submit",function(e){
+  e.preventDefault();var c=calc(),err=$("#err"),done=$("#done");err.textContent="";done.hidden=true;
+  if(c.n<=0){err.textContent=tr("err_dates");return}
+  if(state.adults+state.children>c.r.cap){err.textContent=tr("err_cap",{n:c.r.cap});return}
+  var nm=$("#gname").value.trim();
+  done.textContent=tr("done",{name:nm?" ("+nm+")":""});done.hidden=false;update();
+});
+
+/* events */
+$$(".lang button").forEach(function(b){b.addEventListener("click",function(){lang=b.dataset.lang;try{LS&&LS.setItem("cirta-lang",lang)}catch(e){}applyLang()})});
+var burger=$("#burger"),nav=$("#nav");
+burger.addEventListener("click",function(){var o=nav.classList.toggle("open");burger.setAttribute("aria-expanded",o)});
+$$("#nav a").forEach(function(a){a.addEventListener("click",function(){nav.classList.remove("open");burger.setAttribute("aria-expanded","false")})});
+document.addEventListener("click",function(e){
+  var t=e.target.closest("button,a");if(!t)return;
+  if(t.dataset.room){state.thumb[t.dataset.room]=+t.dataset.i;renderStatic();return}
+  if(t.dataset.pick){$("#room").value=t.dataset.pick;update();return}
+  if(t.dataset.g!==undefined){var g=GAL[+t.dataset.g];$("#lbImg").style.setProperty("--g",g.g);$("#lbCap").textContent=g.n[lang];var lb=$("#lb");if(lb.showModal)lb.showModal();else lb.setAttribute("open","");return}
+  if(t.dataset.copy){var el=$("#"+t.dataset.copy),txt=el.textContent;
+    var ok=function(){var o=t.textContent;t.textContent="✓";setTimeout(function(){t.textContent=tr("copy")},1200)};
+    try{navigator.clipboard.writeText(txt).then(ok,function(){var r=document.createRange();r.selectNodeContents(el);var s=getSelection();s.removeAllRanges();s.addRange(r)})}catch(x){}}
+});
+$("#lbClose").addEventListener("click",function(){var lb=$("#lb");if(lb.close)lb.close();else lb.removeAttribute("open")});
+$("#lb").addEventListener("click",function(e){if(e.target===this&&this.close)this.close()});
+$("#yr").textContent=new Date().getFullYear();
+applyLang();
+})();
+</script>
+
+</body></html>
